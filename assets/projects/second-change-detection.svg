@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 206" width="490" height="206" role="img" aria-labelledby="pt pd">
+<title id="pt">SECOND change detection</title>
+<desc id="pd">Finds where land changed in aerial image pairs, and from what to what. Bi-SRNet-DF lifts SeK from 13.92 to 21.00. Built with PyTorch, ResNet-34, Remote sensing.</desc>
+<style>
+.sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}
+.mth{font-family:"Times New Roman",Times,"Liberation Serif","Nimbus Roman",serif}
+.mi{font-family:"Times New Roman",Times,"Liberation Serif","Nimbus Roman",serif;font-style:italic}
+.mono{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace}
+.still{display:none}
+
+.t{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-weight:600;font-size:22px;fill:#f0f6fc}
+.d{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:16px;fill:#c0ccd8}
+.tag{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;font-size:13.5px;font-weight:500;fill:#00f5d4}
+.g1{animation:g1 2.8s ease-in-out infinite}@keyframes g1{0%,100%{opacity:.15}50%{opacity:.95}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.motion{display:none}.still{display:inline}}</style>
+<defs><linearGradient id="pan" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f1823"/><stop offset="1" stop-color="#122733"/></linearGradient></defs>
+<rect x=".75" y=".75" width="488.5" height="204.5" rx="15.25" fill="url(#pan)" stroke="#263a4a" stroke-width="1.5"/>
+<text x="28" y="50" class="t">SECOND change detection</text>
+<text x="28" y="86" class="d">Finds where land changed in aerial</text><text x="28" y="110" class="d">image pairs, and from what to what.</text><text x="28" y="134" class="d">Bi-SRNet-DF lifts SeK from 13.92 to 21.00.</text>
+<path d="M28,156H462" stroke="#1c2c38" stroke-width="1"/>
+<text x="28" y="182" class="tag"><tspan>PyTorch</tspan><tspan dx="18">ResNet-34</tspan><tspan dx="18">Remote sensing</tspan></text>
+<g transform="translate(398,22) scale(.88)"><rect x="6" y="6" width="40" height="40" rx="5" fill="none" stroke="#3f6f84" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="26" y="26" width="40" height="40" rx="5" fill="none" stroke="#00b4d8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><rect class="g1" x="29" y="29" width="14" height="14" rx="3" fill="#00f5d4"/></g>
+</svg>
